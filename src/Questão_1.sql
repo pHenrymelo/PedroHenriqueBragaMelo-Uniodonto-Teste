@@ -1,0 +1,1 @@
+SELECT * FROM Pessoa P LEFT JOIN Fisica F ON P.pess_id = F.fisc_pessoa WHERE F.fisc_pessoa IS NULL
